@@ -61,7 +61,7 @@ Obsidian asks plugins to state these plainly.
 - **No ads, no analytics, no telemetry.** The lookup history and caches stay in
   Obsidian's storage on your device and are never sent anywhere.
 
-Privacy policy: https://lexweave.me/legal/lookup-privacy (see "The Obsidian
+Privacy policy: https://lexweave.org/legal/lookup-privacy (see "The Obsidian
 plugin").
 
 ## Licence
