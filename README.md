@@ -17,12 +17,13 @@ its pronunciation (IPA) and a button to hear it.
 
 ## What you need
 
-- **A Gemini API key from Google**, which you create in Google AI Studio with a
-  Google account and paste into the plugin's settings. The settings walk you
-  through it.
+- **An API key from one AI company: OpenAI, Anthropic (Claude) or Google
+  (Gemini).** You choose the company in the plugin's settings, create the key
+  on that company's own site, and paste it in. You pay that company directly
+  for what you use, from credit you buy from it first (at least $5).
 - Optional: a Google Cloud key for Cloud Translation, and one for Google's cloud
-  voices. Without them the plugin uses Gemini for translation and your device's
-  own voices for reading aloud.
+  voices. Without them your AI company translates, and your device's own voices
+  read aloud.
 
 ## Before you install: what this plugin does and doesn't do
 
@@ -32,25 +33,29 @@ Obsidian asks plugins to state these plainly.
   repository. Obsidian's community directory reviews it there and checks that
   every release here is built from it. This repository holds only the release
   files.
-- **Payment: the plugin is free; Google's services may not be.** Lookups go to
-  Google's APIs with your own keys. Whether Google charges you depends on the
-  plan you have with Google and how much you use; any charge is between you and
-  Google. LexWeave receives nothing from it.
-- **Account: a Google account is needed** to create the Gemini key. There is no
-  LexWeave account.
-- **Network use: only Google, and only for what you ask.**
-  - **Gemini API** (`generativelanguage.googleapis.com`): the text you look up,
+- **Payment: the plugin is free; you pay the AI company for what you use.**
+  Lookups go to the company you choose, with your own key, and are paid from
+  credit you buy from that company. Any charge is between you and that
+  company. LexWeave receives nothing from it.
+- **Account: an account at the AI company you choose is needed** to create its
+  key. There is no LexWeave account.
+- **Network use: only the AI company you choose and, if you add their keys,
+  Google's translation and voices; and only for what you ask.**
+  - **The AI company you choose**, one of the **OpenAI API**
+    (`api.openai.com`), the **Claude API** (`api.anthropic.com`) or the
+    **Gemini API** (`generativelanguage.googleapis.com`): the text you look up,
     the sentence before and after it (a setting lets you send only the sentence,
     or the whole paragraph), and any question you ask about it. This is how the
-    meaning, translation or answer is made.
+    meaning, translation or answer is made. Only the company you chose gets
+    it.
   - **Cloud Translation API** (`translation.googleapis.com`), only if you add
-    its key: a passage to translate when Gemini is unavailable.
+    its key: a passage to translate when your AI company is unavailable.
   - **Cloud Text-to-Speech API** (`texttospeech.googleapis.com`), only if you
     choose Google's voices and add its key: the text to read aloud, and a request
     for the list of voices.
 
-  Everything goes straight from Obsidian on your device to Google. There is no
-  LexWeave server in between.
+  Everything goes straight from Obsidian on your device to these companies.
+  There is no LexWeave server in between.
 - **Files outside your vault: none.** The plugin reads and writes only inside
   your vault: its settings file, and the notes you choose to save to or insert
   into.
