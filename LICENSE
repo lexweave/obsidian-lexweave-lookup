@@ -15,10 +15,12 @@ to this repository's releases. The Plugin's source code is not published.
    or in part, or publish it anywhere else. Linking to this repository, or to
    the Plugin's page in Obsidian's community directory, is welcome.
 
-3. Google's services. The Plugin sends the text you choose to look up to
-   Google's services, using API keys that you create and enter yourself (see
-   the README). Your use of those services is under Google's terms, and any
-   charges for it are between you and Google.
+3. The services you choose. The Plugin sends the text you choose to look up
+   to the AI company you pick in its settings (OpenAI, Anthropic or Google)
+   and, only if you add their keys, to Google's translation and voice
+   services, using API keys that you create and enter yourself (see the
+   README). Your use of those services is under their own terms, and any
+   charges for it are between you and the company that provides them.
 
 4. No warranty. The Plugin is provided "as is", without warranty of any kind,
    express or implied, including the warranties of merchantability, fitness

@@ -1,7 +1,7 @@
 # LexWeave Lookup for Obsidian
 
 Reading English in Obsidian and stuck on a word? Double-click it in reading view
-or in a PDF (or, while editing, select it and run "Translate Selection in Popup"),
+or in a PDF (while editing, double-click it and click the small icon beside it),
 and a card tells you what it means in that sentence, in your own language, with
 its pronunciation (IPA) and a button to hear it.
 
@@ -24,6 +24,15 @@ its pronunciation (IPA) and a button to hear it.
 - Optional: a Google Cloud key for Cloud Translation, and one for Google's cloud
   voices. Without them your AI company translates, and your device's own voices
   read aloud.
+
+## Your key
+
+- **Give your key a spending limit.** Set it at the AI company: we strongly
+  suggest $5 (the key's help in the plugin's settings says how). Then, whatever
+  happens to the key, you are never charged more than that.
+- **Install only plugins you trust.** Obsidian lets every plugin read what it
+  keeps on your computer, keys included: that is how its plugins work, and no
+  plugin can protect your key from another one.
 
 ## Before you install: what this plugin does and doesn't do
 
