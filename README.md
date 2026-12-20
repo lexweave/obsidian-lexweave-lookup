@@ -65,13 +65,13 @@ Obsidian asks plugins to state these plainly.
 
   Everything goes straight from Obsidian on your device to these companies.
   There is no LexWeave server in between.
-- **Files outside your vault: none.** The plugin reads and writes only inside
-  your vault: its settings file, and the notes you choose to save to or insert
-  into.
-- **Your API keys are in your vault.** Like every plugin's settings, they are in
-  `.obsidian/plugins/lexweave-lookup/data.json`. If your vault is synced or
-  shared (Obsidian Sync, iCloud, a git repository...), the keys go wherever the
-  vault goes.
+- **Files outside your vault: none.** The plugin writes only inside your vault
+  (its settings file, and the notes you choose to save to or insert into), and
+  your keys to Obsidian's keychain.
+- **Your API keys stay on your device.** They are kept in Obsidian's keychain
+  (Settings → Keychain), not in your vault, so syncing or sharing the vault
+  doesn't carry them; on another device, paste them there once. Removing this
+  plugin leaves them in the keychain: delete them there.
 - **No ads, no analytics, no telemetry.** The lookup history and caches stay in
   Obsidian's storage on your device and are never sent anywhere.
 
