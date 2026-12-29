@@ -7,9 +7,12 @@ its pronunciation (IPA) and a button to hear it.
 
 - **A word you don't know**: the meaning that fits the sentence you are reading,
   not just the first one in the dictionary.
-- **A phrase or a whole passage**: a translation sentence by sentence, the
-  phrases worth knowing in it, and answers to your questions about any part of
-  it (grammar, usage, culture, or your own question).
+- **A phrase or a whole passage**: a translation sentence by sentence, and
+  answers to your questions about any part of it (its grammar, or a question of
+  your own).
+- **You know every word, but something seems to be missing**: press Subtext for
+  the idioms and collocations in a passage, and for what people who grew up
+  with English already know: a quotation, a joke, a person, a custom.
 - **A PDF opened in Obsidian**: the same, in Obsidian's own PDF viewer. You can
   also hold Control and point at a word.
 - **Something worth keeping**: save it to a review note in your vault, or insert
@@ -21,9 +24,6 @@ its pronunciation (IPA) and a button to hear it.
   (Gemini).** You choose the company in the plugin's settings, create the key
   on that company's own site, and paste it in. You pay that company directly
   for what you use, from credit you buy from it first (at least $5).
-- Optional: a Google Cloud key for Cloud Translation, and one for Google's cloud
-  voices. Without them your AI company translates, and your device's own voices
-  read aloud.
 
 ## Your key
 
@@ -48,22 +48,15 @@ Obsidian asks plugins to state these plainly.
   company. LexWeave receives nothing from it.
 - **Account: an account at the AI company you choose is needed** to create its
   key. There is no LexWeave account.
-- **Network use: only the AI company you choose and, if you add their keys,
-  Google's translation and voices; and only for what you ask.**
-  - **The AI company you choose**, one of the **OpenAI API**
-    (`api.openai.com`), the **Claude API** (`api.anthropic.com`) or the
-    **Gemini API** (`generativelanguage.googleapis.com`): the text you look up,
-    the sentence before and after it (a setting lets you send only the sentence,
-    or the whole paragraph), and any question you ask about it. This is how the
-    meaning, translation or answer is made. Only the company you chose gets
-    it.
-  - **Cloud Translation API** (`translation.googleapis.com`), only if you add
-    its key: a passage to translate when your AI company is unavailable.
-  - **Cloud Text-to-Speech API** (`texttospeech.googleapis.com`), only if you
-    choose Google's voices and add its key: the text to read aloud, and a request
-    for the list of voices.
+- **Network use: only the AI company you choose, and only for what you ask.**
+  That is the **OpenAI API** (`api.openai.com`), the **Claude API**
+  (`api.anthropic.com`) or the **Gemini API**
+  (`generativelanguage.googleapis.com`). It gets the text you look up, the sentence
+  before and after it (a setting lets you send only the sentence, or the whole
+  paragraph), and any question you ask about it. This is how the meaning,
+  translation or answer is made. Only the company you chose gets it.
 
-  Everything goes straight from Obsidian on your device to these companies.
+  Everything goes straight from Obsidian on your device to that company.
   There is no LexWeave server in between.
 - **Files outside your vault: none.** The plugin writes only inside your vault
   (its settings file, and the notes you choose to save to or insert into), and
